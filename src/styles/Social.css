@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* Social Links */
+
+.socialLinks {
+    display: flex;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    padding-bottom: 20px;
+}
+
+/* Social Icons */
+.socialLinks svg {
+    color: #A3A3A3;
+    font-size: 24px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hover Effects */
+.socialLinks svg:hover {
+    color: #C6BCA8;
+    transform: translateY(-5px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .socialLinks {
+        justify-content: center;
+        gap: 25px;
+    }
+}

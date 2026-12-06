@@ -1,0 +1,129 @@
+
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Global */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #050505;
+    color: #F5F5F5;
+    margin: 0;
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+/* Hero Section */
+.hero-container {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 8%;
+    gap: 50px;
+    background: #050505;
+}
+
+.hero {
+    flex: 1;
+    max-width: 750px;
+}
+
+/* Main Heading */
+.hero h1 {
+    font-family: "BBH Bogle", sans-serif;
+    font-size: clamp(38px, 5vw, 65px);
+    font-weight: 400;
+    color: #F5F5F5;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #C6BCA8;
+}
+
+/* Subtitle */
+.hero h2 {
+    font-size: 29px;
+    font-weight: 600;
+    color: #E5E5E5;
+    margin-bottom: 20px;
+}
+
+/* Description */
+.hero p {
+    font-size: 19px;
+    line-height: 1.9;
+    color: #A3A3A3;
+    max-width: 650px;
+}
+
+/* Buttons */
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.hero-buttons a {
+    display: inline-block;
+    padding: 13px 27px;
+    border: 1px solid #C6BCA8;
+    border-radius: 6px;
+    color: #C6BCA8;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.hero-buttons a:hover {
+    background: #C6BCA8;
+    color: #050505;
+    border-color: #C6BCA8;
+    transform: translateY(-3px);
+}
+
+/* Hero Image */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 350px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    filter: grayscale(100%);
+    border: 1px solid #292929;
+    transition: all 0.4s ease;
+}
+
+.hero-image img:hover {
+    filter: grayscale(20%);
+    border-color: #C6BCA8;
+    transform: scale(1.02);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 6%;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        width: 270px;
+        height: 320px;
+    }
+}

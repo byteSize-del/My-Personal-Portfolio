@@ -1,0 +1,213 @@
+
+/* Projects Page */
+
+.projects-page {
+    min-height: 100vh;
+    background-color: #050505;
+    color: #F5F5F5;
+    padding: 80px 8%;
+}
+
+/* Header */
+
+.projects-header {
+    max-width: 750px;
+    margin-bottom: 65px;
+}
+
+.section-tag {
+    color: #C6BCA8;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.projects-header h1 {
+    font-family: "BBH Bogle", sans-serif;
+    font-size: clamp(40px, 6vw, 70px);
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.projects-header h1 span,
+.projects-footer h2 span {
+    color: #C6BCA8;
+}
+
+.projects-header > p:last-child {
+    color: #A3A3A3;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+/* Project Grid */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Project Card */
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 330px;
+    padding: 30px;
+    background-color: #111111;
+    border: 1px solid #292929;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    border-color: #C6BCA8;
+    transform: translateY(-6px);
+    background-color: #141414;
+}
+
+/* Card Top */
+
+.project-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.project-top span:first-child {
+    color: #777777;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.project-arrow {
+    color: #C6BCA8;
+    font-size: 24px;
+}
+
+/* Card Content */
+
+.project-card h2 {
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.project-description {
+    color: #A3A3A3;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Technologies */
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: auto;
+    margin-bottom: 25px;
+}
+
+.project-tech span {
+    color: #C6BCA8;
+    background-color: #1C1B19;
+    border: 1px solid #39352E;
+    border-radius: 4px;
+    padding: 7px 12px;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 14px;
+}
+
+/* Links */
+
+.project-links {
+    display: flex;
+    gap: 20px;
+    border-top: 1px solid #292929;
+    padding-top: 20px;
+}
+
+.project-links a {
+    color: #D4D4D8;
+    text-decoration: none;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.project-links a:hover {
+    color: #C6BCA8;
+}
+
+/* Bottom Section */
+
+.projects-footer {
+    text-align: center;
+    margin-top: 100px;
+    padding: 55px 20px;
+    border-top: 1px solid #292929;
+}
+
+.projects-footer h2 {
+    font-family: "BBH Bogle", sans-serif;
+    font-size: clamp(25px, 4vw, 38px);
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.projects-footer p {
+    color: #A3A3A3;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.projects-footer a {
+    display: inline-block;
+    color: #C6BCA8;
+    border: 1px solid #C6BCA8;
+    border-radius: 6px;
+    padding: 12px 22px;
+    text-decoration: none;
+    font-family: "Roboto Condensed", sans-serif;
+    transition: all 0.3s ease;
+}
+
+.projects-footer a:hover {
+    color: #050505;
+    background-color: #C6BCA8;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .projects-page {
+        padding: 55px 6%;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-footer {
+        margin-top: 65px;
+    }
+}
+
+@media (max-width: 480px) {
+    .project-card {
+        padding: 22px;
+    }
+
+    .project-card h2 {
+        font-size: 23px;
+    }
+}

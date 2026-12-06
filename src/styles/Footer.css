@@ -1,0 +1,26 @@
+/* Footer */
+
+footer {
+    font-family: "Roboto Condensed", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    text-align: center;
+
+    background-color: #080808;
+    color: #A3A3A3;
+
+    padding: 25px 20px;
+    border-top: 1px solid #292929;
+    letter-spacing: 0.5px;
+}
+
+/* Highlighted Text */
+footer span {
+    color: #C6BCA8;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+footer span:hover {
+    color: #F5F5F5;
+}
